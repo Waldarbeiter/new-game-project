@@ -3,3 +3,7 @@
 *.tmp
 *.log
 export_presets.cfg
+
+# Auto-push
+.auto-push.pid
+auto-push.sh
